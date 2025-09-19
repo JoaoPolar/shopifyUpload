@@ -1,0 +1,34 @@
+# Node.js (pasta nodejs-legacy)
+nodejs-legacy/node_modules/
+nodejs-legacy/.env
+
+# Arquivos de ambiente
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Arquivos temporários
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Arquivos de build (se houver)
+dist/
+build/
+
+# Arquivos do sistema
+.vscode/
+.idea/
+
+# Arquivos CSV com dados sensíveis (opcional)
+# collections*.csv
+
+# Backup da extensão (se gerado)
+chrome-extension.zip
